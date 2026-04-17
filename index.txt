@@ -3,9 +3,4 @@ kubernetes
 cloud
 devops
 linux
-hiiiiiii
-grafana
-paa
-networks
-internet
-swathi
+hiiiiiii 
